@@ -7,7 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="format-detection" content="telephone=no,email=no,address=no">
-<title>送你一棵圣诞树 🎄</title>
+<title>送给 Jadiy 的圣诞树 🎄</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
@@ -32,10 +32,10 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke
 <canvas id="snow" role="img" aria-label="粉雪中，一颗流星从礼盒飞出，点亮一棵爱心圣诞树。"></canvas>
 <nav aria-label="贺卡">
 <button type="button" id="again" class="icon" aria-label="重播动画" title="重播动画"><svg viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 1 7M4 4v6h6"/></svg></button>
-<button type="button" id="sound" title="薛之谦 · 认真的雪" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="muted" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M16 9q3 3 0 6m3-9q6 6 0 12"/></svg><span id="soundLabel">开启声音</span></button>
+<button type="button" id="sound" title="认真的雪" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="muted" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M16 9q3 3 0 6m3-9q6 6 0 12"/></svg><span id="soundLabel">开启声音</span></button>
 </nav>
 <div id="note" role="status" hidden></div>
-<audio id="song" src="./snow.mp3" preload="metadata" loop playsinline webkit-playsinline hidden></audio>
+<audio id="song" src="./music.mp3" preload="metadata" loop playsinline webkit-playsinline hidden></audio>
 <script>
 (()=>{
   'use strict';
@@ -135,7 +135,7 @@ function makeCard(canvas,create){
   function rng(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
   const rnd=d=>(rng()-.5)*d,arr=(n,f)=>Array.from({length:n},(_,i)=>f(i));
   let W=0,H=0,ratio=1,portrait,base,mid,span,sky,unit,scale,cosA,sinA,cosP,sinP,sceneTime=0;
-  const view={turn:0,tilt:0,zoom:1,bx:-1e3,by:-1e3,force:0,quality:1,film:false,text:['Jadiy, Merry Christmas','圣诞快乐，天天开心']};
+  const view={turn:0,tilt:0,zoom:1,bx:-1e3,by:-1e3,force:0,quality:1,film:false,text:["Jadiy, Merry Christmas","圣诞快乐，天天开心"]};
   const palettes=['#ff87ba','#ffd3e6','#ffb3d9','#fff5f5','#d1cdff','#ff71b8','#e1f8ff','#ffa1c8','#ecc3ff','#ffdbb6','#c5f7ec'];
   const pad=(size)=>{let a=create();a.width=a.height=size;return a};
   const sprites=palettes.map((col,i)=>{
